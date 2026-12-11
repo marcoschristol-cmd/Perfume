@@ -1,0 +1,8 @@
+{
+  "name": "Maison Nomade — Alta Perfumaria Artesanal",
+  "description": "Landing page editorial da Maison Nomade para apresentação de fragrâncias autorais em Extrait de Parfum e registro de interesse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
